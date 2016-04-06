@@ -1,4 +1,4 @@
-# This will the written tutorial on how i built my DemoRailsAPI
+# How I made DemoRailsAPI
 
 = Pre-Requisite 
 * Ruby 2.x
